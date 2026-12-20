@@ -414,6 +414,11 @@ public class R2D2ttsZulu {
         StdDraw.setPenColor(COULEUR_SABLE);
         StdDraw.filledRectangle(50, 11.5, 50, 11.5);
 
+        // Si le texte est entièrement lu, on s'arrête là pour laisser le décor propre
+        if (indexCourant >= texte.length()) {
+            return;
+        }
+
         // 4. Indication de la fréquence au-dessus du bandeau
         StdDraw.setFont(new Font("Monospaced", Font.BOLD, 16));
         StdDraw.setPenColor(new Color(45, 25, 10));
